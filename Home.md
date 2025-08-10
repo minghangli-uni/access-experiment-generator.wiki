@@ -16,7 +16,7 @@ The generator leverages Git branching to manage the new experiments. Starting fr
 
 ## 3. Consistent and repeatable ensemble generation
 
-By using a scripted approach, the experiment creation process is reproducible. Given the same control setup and the same YAML input file, the generator will always produce identical experiment branches. This consistency helps with debugging and sharing experiment setups - anyone with the YAML specification and base repository can regenerate the ensemble. It eliminates the risk of human error when copying files or editing parameters b# y hand across tens or hundreds of runs.
+By using a scripted approach, the experiment creation process is reproducible. Given the same control setup and the same YAML input file, the generator will always produce identical experiment branches. This consistency helps with debugging and sharing experiment setups - anyone with the YAML specification and base repository can regenerate the ensemble. It eliminates the risk of human error when copying files or editing parameters by hand across tens or hundreds of runs.
 
 ## 4. Payu integration
 
